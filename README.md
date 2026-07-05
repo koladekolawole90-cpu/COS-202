@@ -21,7 +21,7 @@ git init
 git add .
 git commit -m "Solutions 1 & 2: MC calculator and PPC CGPA calculator"
 git branch -M main
-git remote add origin https://github.com/<your-username>/COS202.git
+git remote add origin https://github.com/koladekolawole90-cpu/COS202.git
 git push -u origin main
 ```
 
@@ -35,7 +35,7 @@ On a fresh clone (e.g. to prove it works end-to-end for your screenshots):
 
 ```bash
 cd ~
-git clone https://github.com/<your-username>/COS202.git
+git clone https://github.com/koladekolawole90-cpu/COS202.git
 cd COS202
 python3 --version        # confirm Python 3 is present
 python3 mc_calculator.py
