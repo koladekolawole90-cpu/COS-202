@@ -1,4 +1,6 @@
-# COS202 — Friday to Monday Assignment (01/07/2026)
+# COS202 — Mathematical Calculator & Personal Pocket CGPA Calculator
+
+Assignment: Friday to Monday Assignment (01/07/2026)
 
 Two Python 3 console programs, no external dependencies.
 
@@ -11,38 +13,16 @@ Requires only Python 3.6+ (standard library `os` module, nothing to `pip install
 
 ---
 
-## 1. Push this to your own GitHub repo
-
-If you already have the `COS202` repo created on GitHub, run this from inside this folder:
+## How to run
 
 ```bash
-cd cos202
-git init
-git add .
-git commit -m "Solutions 1 & 2: MC calculator and PPC CGPA calculator"
-git branch -M main
-git remote add origin https://github.com/koladekolawole90-cpu/COS202.git
-git push -u origin main
-```
-
-If the repo doesn't exist yet, create it first at github.com/new (name it `COS202`, no README/gitignore so it's empty), then run the block above.
-
----
-
-## 2. Clone and run on WSL (Ubuntu)
-
-On a fresh clone (e.g. to prove it works end-to-end for your screenshots):
-
-```bash
-cd ~
-git clone https://github.com/koladekolawole90-cpu/COS202.git
-cd COS202
-python3 --version        # confirm Python 3 is present
+git clone https://github.com/koladekolawole90-cpu/COS-202.git
+cd COS-202
 python3 mc_calculator.py
 python3 ppc_calculator.py
 ```
 
-If `python3` isn't found on WSL:
+If `python3` isn't found:
 
 ```bash
 sudo apt update
@@ -51,28 +31,17 @@ sudo apt install -y python3
 
 ---
 
-## 3. Screenshot checklist (for the manual/documentation)
+## Screenshots
 
-For each program, capture:
-
-1. The startup menu screen.
-2. A completed operation showing the result (e.g. MC: `12 + 8` → `20`; PPC: a 2–3 course GPA computation with the results table and classification).
-3. An error path handled gracefully (e.g. MC: divide by zero; PPC: invalid score like `150`).
-4. The `OFF` exit message.
-
-Save screenshots into a `screenshots/` folder in the repo, e.g.:
-
-```bash
-mkdir screenshots
-# move/save your .png files here
-git add screenshots/
-git commit -m "Add screenshots"
-git push
-```
+See the [`screenshots/`](./screenshots) folder for:
+- Startup menu (both programs)
+- A completed operation with result
+- An error path handled gracefully (divide by zero, out-of-range score)
+- The `OFF` exit message
 
 ---
 
-## 4. Notes on the code (for your report)
+## Notes on the code
 
 **MC (`mc_calculator.py`)**
 - Menu-driven loop; input validated with `try/except ValueError` so bad input never crashes the program.
